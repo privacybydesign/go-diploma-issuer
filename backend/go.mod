@@ -1,6 +1,6 @@
 module go-diploma-issuer
 
-go 1.27
+go 1.27.5
 
 require (
 	github.com/digitorus/pkcs7 v0.0.0-20260821105541-05f79448fa77
